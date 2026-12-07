@@ -10,7 +10,7 @@ import { useLocalTime } from '../components/Nav'
 import { cx } from '../lib/cx'
 
 const ease = [0.22, 1, 0.36, 1] as const
-const homeProjectOrder = ['grant-panel', 'alia', 'traffic', 'turnover', 'emotion', 'tb-detect']
+const homeProjectOrder = ['grant-panel', 'alia', 'traffic', 'turnover', 'emotion', 'tb-detect', 'overfitted']
 const homeProjects = homeProjectOrder.map((slug) => {
   const project = projects.find((item) => item.slug === slug)
   if (!project) throw new Error(`Home project not found: ${slug}`)
